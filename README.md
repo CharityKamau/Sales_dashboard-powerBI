@@ -9,4 +9,4 @@ This dashboard analyzes sales performance
 * DAX
 
 # Dashboard 
-![Dashboard](dashboard.png)
+![Dashboard](Screenshot 2026-07-18 193429(1).png)
